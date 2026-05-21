@@ -1,16 +1,59 @@
-## Hi there 👋
+# Piyush Patel
 
-<!--
-**piyush-talent-intelligence/piyush-talent-intelligence** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI-Driven Technical Talent Acquisition Professional
 
-Here are some ideas to get you started:
+Technical recruiter focused on:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI-Assisted Sourcing
+- Technical Recruitment
+- Boolean & X-Ray Search
+- Talent Intelligence
+- Recruiter Operating Systems
+- Technical Hiring Workflows
+
+---
+
+## Technical Hiring Experience
+
+### Roles Worked On
+
+- Playwright Test AI Engineer
+- VB6 / VB.NET / WPF / MVVM Developer
+- C++ / CUDA / GPU Multimedia Engineer
+
+---
+
+## Areas of Focus
+
+- AI Recruiting Workflows
+- Technical Talent Intelligence
+- Recruiter Dashboards
+- Market Mapping
+- Technical Sourcing Strategy
+- Recruitment Analytics
+
+---
+
+## Portfolio Projects
+
+- AI-Assisted Recruitment Workflow
+- Technical Hiring Case Studies
+- Talent Intelligence Reports
+- Recruiter Operating System
+- Technical Market Maps
+
+---
+
+## Current Learning Focus
+
+- AI for Recruiting
+- Talent Intelligence
+- Strategic Sourcing
+- Recruitment Analytics
+- Recruiting Operations
+
+---
+
+## Portfolio Repository
+
+[AI-Recruiting-Portfolio](https://github.com/piyush-talent-intelligence/AI-Recruiting-Portfolio)
